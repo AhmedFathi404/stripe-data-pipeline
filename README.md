@@ -134,7 +134,7 @@ customers_summary
 
 Notes
 
-DAG runs daily
+DAG runs hourly
 
 Includes retry mechanism
 
