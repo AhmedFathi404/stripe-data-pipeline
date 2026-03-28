@@ -1,0 +1,459 @@
+[2026-03-27T23:18:57.260+0000] {processor.py:161} INFO - Started process (PID=87) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:18:57.264+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:18:57.271+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:18:57.270+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:18:57.309+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:18:57.699+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:18:57.698+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_nested_branch_dag
+[2026-03-27T23:18:57.722+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:18:57.721+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:example_nested_branch_dag
+[2026-03-27T23:18:57.740+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:18:57.739+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_nested_branch_dag
+[2026-03-27T23:18:57.742+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:18:57.741+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:18:57.771+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:18:57.771+0000] {dag.py:3118} INFO - Creating ORM DAG for example_nested_branch_dag
+[2026-03-27T23:18:57.898+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:18:57.898+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:18:57.983+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.739 seconds
+[2026-03-27T23:19:28.723+0000] {processor.py:161} INFO - Started process (PID=146) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:19:28.727+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:19:28.732+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:28.731+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:19:28.771+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:19:28.859+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:28.858+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:19:28.946+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:28.945+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:19:29.027+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.339 seconds
+[2026-03-27T23:19:59.454+0000] {processor.py:161} INFO - Started process (PID=205) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:19:59.455+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:19:59.461+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:59.460+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:19:59.484+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:19:59.534+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:59.533+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:19:59.609+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:59.609+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:19:59.702+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.261 seconds
+[2026-03-27T23:20:30.329+0000] {processor.py:161} INFO - Started process (PID=264) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:20:30.330+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:20:30.334+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:20:30.333+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:20:30.351+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:20:30.394+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:20:30.394+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:20:30.450+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:20:30.449+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:20:30.729+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.410 seconds
+[2026-03-27T23:21:01.369+0000] {processor.py:161} INFO - Started process (PID=324) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:21:01.371+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:21:01.374+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:01.374+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:21:01.403+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:21:01.468+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:01.467+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:21:01.546+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:01.545+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:21:01.813+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.452 seconds
+[2026-03-27T23:21:32.548+0000] {processor.py:161} INFO - Started process (PID=383) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:21:32.550+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:21:32.554+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:32.553+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:21:32.579+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:21:32.616+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:32.615+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:21:32.662+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:32.662+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:21:32.696+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.167 seconds
+[2026-03-27T23:22:02.821+0000] {processor.py:161} INFO - Started process (PID=441) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:22:02.823+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:22:02.827+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:02.826+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:22:02.856+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:22:02.972+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:02.971+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:22:03.134+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:03.133+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:22:03.189+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.388 seconds
+[2026-03-27T23:22:33.366+0000] {processor.py:161} INFO - Started process (PID=499) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:22:33.368+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:22:33.373+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:33.372+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:22:33.395+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:22:33.434+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:33.433+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:22:33.478+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:33.478+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:22:33.531+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.176 seconds
+[2026-03-27T23:23:03.843+0000] {processor.py:161} INFO - Started process (PID=560) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:23:03.845+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:23:03.848+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:03.847+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:23:03.863+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:23:03.896+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:03.896+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:23:03.929+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:03.929+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:23:03.969+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.135 seconds
+[2026-03-27T23:23:34.536+0000] {processor.py:161} INFO - Started process (PID=619) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:23:34.538+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:23:34.543+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:34.542+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:23:34.563+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:23:34.605+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:34.605+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:23:34.638+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:34.638+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:23:34.668+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.144 seconds
+[2026-03-27T23:24:05.127+0000] {processor.py:161} INFO - Started process (PID=678) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:24:05.129+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:24:05.132+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:05.131+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:24:05.147+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:24:05.178+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:05.177+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:24:05.211+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:05.210+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:24:05.244+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.125 seconds
+[2026-03-27T23:24:35.568+0000] {processor.py:161} INFO - Started process (PID=737) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:24:35.571+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:24:35.575+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:35.574+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:24:35.601+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:24:35.667+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:35.666+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:24:35.733+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:35.731+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:24:35.832+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.279 seconds
+[2026-03-27T23:25:05.977+0000] {processor.py:161} INFO - Started process (PID=795) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:25:05.978+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:25:05.982+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:05.981+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:25:06.003+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:25:06.037+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:06.037+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:25:06.074+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:06.074+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:25:06.112+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.144 seconds
+[2026-03-27T23:25:38.675+0000] {processor.py:161} INFO - Started process (PID=854) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:25:38.677+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:25:38.683+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:38.682+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:25:38.718+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:25:38.843+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:38.832+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:25:38.995+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:38.995+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:25:39.083+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.433 seconds
+[2026-03-27T23:26:09.450+0000] {processor.py:161} INFO - Started process (PID=913) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:26:09.452+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:26:09.455+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:26:09.455+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:26:09.475+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:26:09.524+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:26:09.524+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:26:09.567+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:26:09.566+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:26:09.605+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.167 seconds
+[2026-03-27T23:26:39.943+0000] {processor.py:161} INFO - Started process (PID=972) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:26:39.944+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:26:39.947+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:26:39.947+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:26:39.971+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:26:40.011+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:26:40.011+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:26:40.058+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:26:40.058+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:26:40.097+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.163 seconds
+[2026-03-27T23:27:11.032+0000] {processor.py:161} INFO - Started process (PID=1031) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:27:11.033+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:27:11.037+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:27:11.036+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:27:11.078+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:27:11.149+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:27:11.148+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:27:11.235+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:27:11.234+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:27:11.280+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.261 seconds
+[2026-03-27T23:27:43.230+0000] {processor.py:161} INFO - Started process (PID=1089) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:27:43.236+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:27:43.245+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:27:43.244+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:27:43.293+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:27:43.414+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:27:43.413+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:27:43.599+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:27:43.587+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:27:43.756+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.571 seconds
+[2026-03-27T23:28:14.130+0000] {processor.py:161} INFO - Started process (PID=1147) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:28:14.132+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:28:14.137+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:14.136+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:28:14.162+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:28:14.214+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:14.213+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:28:14.324+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:14.323+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:28:14.481+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.364 seconds
+[2026-03-27T23:28:51.820+0000] {processor.py:161} INFO - Started process (PID=1211) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:28:51.823+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:28:51.827+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:51.826+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:28:51.921+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:28:52.123+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:52.122+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:28:52.276+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:52.275+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:28:52.420+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.640 seconds
+[2026-03-27T23:29:26.489+0000] {processor.py:161} INFO - Started process (PID=1271) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:29:26.493+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:29:26.499+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:26.498+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:29:26.548+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:29:26.666+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:26.665+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:29:26.773+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:26.772+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:29:26.947+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.475 seconds
+[2026-03-27T23:29:57.437+0000] {processor.py:161} INFO - Started process (PID=1331) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:29:57.439+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:29:57.443+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:57.443+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:29:57.458+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:29:57.491+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:57.490+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:29:57.532+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:57.531+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:29:57.996+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.568 seconds
+[2026-03-27T23:30:41.886+0000] {processor.py:161} INFO - Started process (PID=1386) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:30:41.902+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:30:41.909+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:30:41.907+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:30:41.969+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:30:42.092+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:30:42.092+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:30:42.348+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:30:42.348+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:30:42.629+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.780 seconds
+[2026-03-27T23:31:59.234+0000] {processor.py:161} INFO - Started process (PID=1451) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:31:59.356+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:31:59.725+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:31:59.724+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:32:00.149+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:32:00.833+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:32:00.832+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:32:01.637+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:32:01.636+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:32:02.303+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 3.151 seconds
+[2026-03-27T23:32:33.060+0000] {processor.py:161} INFO - Started process (PID=1509) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:32:33.068+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:32:33.079+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:32:33.078+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:32:33.145+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:32:33.202+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:32:33.202+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:32:33.250+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:32:33.249+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:32:33.297+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.264 seconds
+[2026-03-27T23:33:03.982+0000] {processor.py:161} INFO - Started process (PID=1568) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:33:03.983+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:33:03.986+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:33:03.986+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:33:04.011+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:33:04.061+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:33:04.061+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:33:04.114+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:33:04.114+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:33:04.184+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.216 seconds
+[2026-03-27T23:33:48.140+0000] {processor.py:161} INFO - Started process (PID=1626) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:33:48.148+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:33:48.190+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:33:48.189+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:33:48.695+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:33:49.257+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:33:49.256+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:33:50.282+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:33:50.275+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:33:50.508+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 2.400 seconds
+[2026-03-27T23:35:21.561+0000] {processor.py:161} INFO - Started process (PID=1686) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:35:21.574+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:35:21.592+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:35:21.584+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:35:21.747+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:35:21.981+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:35:21.980+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:35:23.105+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:35:23.067+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:35:23.582+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 2.062 seconds
+[2026-03-27T23:36:30.042+0000] {processor.py:161} INFO - Started process (PID=1749) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:36:30.057+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:36:30.100+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:36:30.099+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:36:30.283+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:36:30.531+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:36:30.531+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:36:30.905+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:36:30.904+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:36:31.137+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 1.142 seconds
+[2026-03-27T23:37:25.492+0000] {processor.py:161} INFO - Started process (PID=1809) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:37:25.500+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:37:25.507+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:37:25.507+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:37:25.592+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:37:25.794+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:37:25.793+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:37:26.044+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:37:26.043+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:37:27.484+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 2.074 seconds
+[2026-03-27T23:38:12.364+0000] {processor.py:161} INFO - Started process (PID=1857) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:38:12.378+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:38:12.411+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:38:12.410+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:38:12.591+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:38:12.774+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:38:12.773+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:38:12.995+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:38:12.994+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:38:13.191+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.881 seconds
+[2026-03-27T23:39:23.285+0000] {processor.py:161} INFO - Started process (PID=1928) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:39:23.294+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:39:23.311+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:39:23.310+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:39:23.432+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:39:23.640+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:39:23.640+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:39:24.072+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:39:24.072+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:39:24.395+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 1.218 seconds
+[2026-03-27T23:40:15.090+0000] {processor.py:161} INFO - Started process (PID=1986) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:40:15.126+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:40:15.150+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:40:15.149+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:40:15.218+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:40:15.354+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:40:15.353+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:40:15.569+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:40:15.569+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:40:15.739+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.684 seconds
+[2026-03-27T23:41:18.958+0000] {processor.py:161} INFO - Started process (PID=2054) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:41:18.971+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:41:18.983+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:41:18.982+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:41:19.082+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:41:19.846+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:41:19.845+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:41:21.623+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:41:21.623+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:41:22.007+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 3.087 seconds
+[2026-03-27T23:42:24.898+0000] {processor.py:161} INFO - Started process (PID=2127) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:42:24.909+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:42:24.917+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:42:24.915+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:42:25.059+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:42:25.313+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:42:25.312+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:42:26.923+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:42:26.923+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:42:27.233+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 2.430 seconds
+[2026-03-27T23:43:06.501+0000] {processor.py:161} INFO - Started process (PID=2168) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:43:06.511+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:43:06.527+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:06.525+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:43:06.623+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:43:06.754+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:06.753+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:43:06.893+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:06.892+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:43:06.962+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.610 seconds
+[2026-03-27T23:43:37.264+0000] {processor.py:161} INFO - Started process (PID=2227) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:43:37.280+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:43:37.292+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:37.286+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:43:37.370+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:43:37.482+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:37.481+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:43:37.606+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:37.606+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:43:37.724+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.497 seconds
+[2026-03-27T23:44:07.984+0000] {processor.py:161} INFO - Started process (PID=2286) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:44:07.986+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:44:07.989+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:07.988+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:44:08.003+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:44:08.040+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:08.039+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:44:08.074+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:08.074+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:44:08.105+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.129 seconds
+[2026-03-27T23:44:38.401+0000] {processor.py:161} INFO - Started process (PID=2345) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:44:38.403+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:44:38.408+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:38.407+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:44:38.431+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:44:38.470+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:38.470+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:44:38.507+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:38.506+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:44:38.548+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.160 seconds
+[2026-03-27T23:45:10.068+0000] {processor.py:161} INFO - Started process (PID=2404) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:45:10.070+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:45:10.086+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:10.074+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:45:10.157+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:45:10.291+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:10.289+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:45:10.435+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:10.434+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:45:10.543+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.522 seconds
+[2026-03-27T23:45:40.974+0000] {processor.py:161} INFO - Started process (PID=2463) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:45:40.976+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:45:40.979+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:40.979+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:45:40.997+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:45:41.096+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:41.091+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:45:41.173+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:41.173+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:45:41.207+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.244 seconds
+[2026-03-27T23:46:12.013+0000] {processor.py:161} INFO - Started process (PID=2522) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:46:12.015+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:46:12.018+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:46:12.017+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:46:12.037+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:46:12.076+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:46:12.075+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:46:12.114+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:46:12.114+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:46:12.150+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.147 seconds
+[2026-03-27T23:47:44.755+0000] {processor.py:161} INFO - Started process (PID=2591) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:47:44.760+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:47:44.762+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:47:44.762+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:47:44.839+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:47:45.006+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:47:45.005+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:47:45.162+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:47:45.162+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:47:45.479+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.747 seconds
+[2026-03-27T23:48:17.228+0000] {processor.py:161} INFO - Started process (PID=2649) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:48:17.230+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:48:17.232+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:17.232+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:48:17.255+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:48:17.357+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:17.356+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:48:17.456+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:17.455+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:48:17.519+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.303 seconds
+[2026-03-27T23:48:54.126+0000] {processor.py:161} INFO - Started process (PID=2701) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:48:54.129+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:48:54.131+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:54.130+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:48:54.165+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:48:54.219+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:54.219+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:48:54.281+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:54.281+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:48:54.352+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.242 seconds
+[2026-03-27T23:49:42.517+0000] {processor.py:161} INFO - Started process (PID=2765) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:49:42.544+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:49:42.580+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:49:42.571+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:49:42.752+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:49:42.941+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:49:42.939+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:49:43.047+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:49:43.047+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:49:43.128+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.634 seconds
+[2026-03-27T23:50:14.266+0000] {processor.py:161} INFO - Started process (PID=2823) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:50:14.269+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:50:14.272+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:14.271+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:50:14.349+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:50:14.479+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:14.479+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:50:14.615+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:14.615+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:50:14.712+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.496 seconds
+[2026-03-27T23:50:45.950+0000] {processor.py:161} INFO - Started process (PID=2881) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:50:45.952+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:50:45.954+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:45.953+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:50:45.972+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:50:46.013+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:46.013+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:50:46.056+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:46.055+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:50:46.093+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.161 seconds
+[2026-03-27T23:51:16.297+0000] {processor.py:161} INFO - Started process (PID=2938) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:51:16.300+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:51:16.301+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:51:16.301+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:51:16.323+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:51:16.365+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:51:16.365+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:51:16.412+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:51:16.412+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:51:16.463+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.176 seconds
+[2026-03-27T23:51:46.981+0000] {processor.py:161} INFO - Started process (PID=2996) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:51:46.994+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:51:46.997+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:51:46.995+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:51:47.075+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:51:47.195+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:51:47.194+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:51:47.357+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:51:47.357+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:51:47.538+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.591 seconds
+[2026-03-27T23:52:17.882+0000] {processor.py:161} INFO - Started process (PID=3054) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:52:17.884+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:52:17.886+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:17.885+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:52:17.903+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:52:18.005+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:18.004+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:52:18.074+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:18.074+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:52:18.125+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.257 seconds
+[2026-03-27T23:52:49.065+0000] {processor.py:161} INFO - Started process (PID=3112) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:52:49.068+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:52:49.074+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:49.073+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:52:49.107+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:52:49.182+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:49.181+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:52:49.319+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:49.319+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:52:49.394+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.360 seconds
+[2026-03-27T23:53:20.039+0000] {processor.py:161} INFO - Started process (PID=3170) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:53:20.041+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:53:20.044+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:20.043+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:53:20.069+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:53:20.170+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:20.169+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:53:20.323+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:20.322+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:53:20.439+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.418 seconds
+[2026-03-27T23:53:50.680+0000] {processor.py:161} INFO - Started process (PID=3227) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:53:50.682+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:53:50.684+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:50.684+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:53:50.710+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:53:50.766+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:50.765+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:53:50.811+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:50.811+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:53:50.869+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.206 seconds
+[2026-03-27T23:54:21.228+0000] {processor.py:161} INFO - Started process (PID=3285) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:54:21.230+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:54:21.232+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:21.231+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:54:21.248+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:54:21.285+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:21.284+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:54:21.321+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:21.320+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:54:21.356+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.137 seconds
+[2026-03-27T23:54:52.159+0000] {processor.py:161} INFO - Started process (PID=3343) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:54:52.161+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:54:52.163+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:52.162+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:54:52.178+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:54:52.210+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:52.210+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:54:52.241+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:52.241+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:54:52.271+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.121 seconds
+[2026-03-27T23:55:22.566+0000] {processor.py:161} INFO - Started process (PID=3401) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:55:22.568+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:55:22.571+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:22.570+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:55:22.596+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:55:22.653+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:22.653+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:55:22.698+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:22.697+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:55:22.733+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.180 seconds
+[2026-03-27T23:55:53.341+0000] {processor.py:161} INFO - Started process (PID=3459) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:55:53.345+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:55:53.352+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:53.351+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:55:53.390+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:55:53.481+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:53.481+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:55:53.597+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:53.596+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:55:53.665+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.348 seconds
+[2026-03-27T23:56:24.195+0000] {processor.py:161} INFO - Started process (PID=3517) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:56:24.197+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:56:24.200+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:24.199+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:56:24.236+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:56:24.355+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:24.354+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:56:24.436+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:24.435+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:56:24.492+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.312 seconds
+[2026-03-27T23:56:54.704+0000] {processor.py:161} INFO - Started process (PID=3574) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:56:54.707+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:56:54.712+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:54.710+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:56:54.769+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:56:54.835+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:54.835+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:56:54.892+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:54.891+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:56:54.959+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.274 seconds
+[2026-03-27T23:57:26.238+0000] {processor.py:161} INFO - Started process (PID=3631) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:57:26.241+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:57:26.244+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:26.243+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:57:26.331+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:57:26.454+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:26.453+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:57:26.561+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:26.561+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:57:26.664+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.464 seconds
+[2026-03-27T23:57:57.026+0000] {processor.py:161} INFO - Started process (PID=3689) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:57:57.030+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:57:57.033+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:57.032+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:57:57.058+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:57:57.114+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:57.114+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:57:57.184+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:57.183+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:57:57.242+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.244 seconds
+[2026-03-27T23:58:28.146+0000] {processor.py:161} INFO - Started process (PID=3747) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:58:28.149+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:58:28.152+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:28.151+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:58:28.174+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:58:28.224+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:28.223+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:58:28.275+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:28.274+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:58:28.316+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.183 seconds
+[2026-03-27T23:58:58.940+0000] {processor.py:161} INFO - Started process (PID=3805) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:58:58.943+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:58:58.950+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:58.949+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:58:59.003+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:58:59.168+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:59.167+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:58:59.317+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:59.316+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:58:59.404+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.509 seconds
+[2026-03-27T23:59:31.289+0000] {processor.py:161} INFO - Started process (PID=3861) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:59:31.296+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-03-27T23:59:31.320+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:59:31.319+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:59:31.385+0000] {processor.py:840} INFO - DAG(s) 'example_nested_branch_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-03-27T23:59:31.517+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:59:31.516+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:59:31.679+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:59:31.678+0000] {dag.py:3954} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:59:31.897+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.662 seconds

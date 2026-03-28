@@ -1,0 +1,438 @@
+[2026-03-27T23:19:14.328+0000] {processor.py:161} INFO - Started process (PID=115) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:19:14.330+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:19:14.335+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:14.334+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:19:14.387+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:19:14.998+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:14.997+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_params_trigger_ui
+[2026-03-27T23:19:15.042+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:15.041+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:example_params_trigger_ui
+[2026-03-27T23:19:15.061+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:15.060+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_params_trigger_ui
+[2026-03-27T23:19:15.062+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:15.062+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:19:15.099+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:15.098+0000] {dag.py:3118} INFO - Creating ORM DAG for example_params_trigger_ui
+[2026-03-27T23:19:15.101+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:15.100+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:19:15.225+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.913 seconds
+[2026-03-27T23:19:45.660+0000] {processor.py:161} INFO - Started process (PID=174) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:19:45.667+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:19:45.710+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:45.709+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:19:45.879+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:19:46.184+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:46.183+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:19:46.314+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:19:46.313+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:19:46.422+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.830 seconds
+[2026-03-27T23:20:17.138+0000] {processor.py:161} INFO - Started process (PID=233) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:20:17.140+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:20:17.155+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:20:17.153+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:20:17.203+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:20:17.314+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:20:17.313+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:20:17.350+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:20:17.349+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:20:17.569+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.448 seconds
+[2026-03-27T23:20:48.095+0000] {processor.py:161} INFO - Started process (PID=293) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:20:48.097+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:20:48.101+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:20:48.100+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:20:48.132+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:20:48.258+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:20:48.256+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:20:48.316+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:20:48.316+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:20:48.558+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.472 seconds
+[2026-03-27T23:21:18.708+0000] {processor.py:161} INFO - Started process (PID=352) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:21:18.711+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:21:18.715+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:18.714+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:21:18.748+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:21:18.905+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:18.904+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:21:18.956+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:18.955+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:21:19.068+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.388 seconds
+[2026-03-27T23:21:49.637+0000] {processor.py:161} INFO - Started process (PID=412) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:21:49.640+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:21:49.646+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:49.646+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:21:49.677+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:21:49.776+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:49.776+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:21:49.798+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:21:49.798+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:21:49.837+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.213 seconds
+[2026-03-27T23:22:20.621+0000] {processor.py:161} INFO - Started process (PID=470) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:22:20.626+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:22:20.633+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:20.632+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:22:20.677+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:22:20.750+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:20.750+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:22:20.781+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:20.780+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:22:20.816+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.212 seconds
+[2026-03-27T23:22:50.998+0000] {processor.py:161} INFO - Started process (PID=531) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:22:50.999+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:22:51.002+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:51.002+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:22:51.030+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:22:51.116+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:51.116+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:22:51.138+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:22:51.137+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:22:51.177+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.188 seconds
+[2026-03-27T23:23:21.473+0000] {processor.py:161} INFO - Started process (PID=590) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:23:21.475+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:23:21.479+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:21.479+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:23:21.513+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:23:21.576+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:21.576+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:23:21.596+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:21.595+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:23:21.644+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.188 seconds
+[2026-03-27T23:23:51.722+0000] {processor.py:161} INFO - Started process (PID=649) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:23:51.725+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:23:51.729+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:51.728+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:23:51.762+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:23:51.880+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:51.880+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:23:51.902+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:23:51.902+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:23:51.942+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.237 seconds
+[2026-03-27T23:24:22.423+0000] {processor.py:161} INFO - Started process (PID=708) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:24:22.426+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:24:22.434+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:22.433+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:24:22.470+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:24:22.605+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:22.604+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:24:22.634+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:22.633+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:24:22.685+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.285 seconds
+[2026-03-27T23:24:52.901+0000] {processor.py:161} INFO - Started process (PID=766) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:24:52.902+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:24:52.905+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:52.905+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:24:52.924+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:24:52.984+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:52.983+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:24:53.003+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:24:53.003+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:24:53.070+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.178 seconds
+[2026-03-27T23:25:23.426+0000] {processor.py:161} INFO - Started process (PID=825) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:25:23.427+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:25:23.430+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:23.429+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:25:23.450+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:25:23.511+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:23.511+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:25:23.529+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:23.529+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:25:23.560+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.143 seconds
+[2026-03-27T23:25:54.755+0000] {processor.py:161} INFO - Started process (PID=884) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:25:54.757+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:25:54.761+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:54.761+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:25:54.786+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:25:54.859+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:54.859+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:25:54.877+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:25:54.877+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:25:55.077+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.339 seconds
+[2026-03-27T23:26:27.692+0000] {processor.py:161} INFO - Started process (PID=943) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:26:27.694+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:26:27.698+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:26:27.697+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:26:27.800+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:26:27.962+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:26:27.962+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:26:27.988+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:26:27.987+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:26:28.250+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.570 seconds
+[2026-03-27T23:26:59.671+0000] {processor.py:161} INFO - Started process (PID=1002) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:26:59.675+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:26:59.682+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:26:59.680+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:26:59.756+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:26:59.931+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:26:59.930+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:27:00.006+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:27:00.005+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:27:00.178+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.529 seconds
+[2026-03-27T23:27:30.826+0000] {processor.py:161} INFO - Started process (PID=1060) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:27:30.828+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:27:30.833+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:27:30.832+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:27:30.859+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:27:30.950+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:27:30.950+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:27:30.980+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:27:30.979+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:27:31.021+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.227 seconds
+[2026-03-27T23:28:01.435+0000] {processor.py:161} INFO - Started process (PID=1116) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:28:01.436+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:28:01.440+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:01.440+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:28:01.464+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:28:01.545+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:01.544+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:28:01.570+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:01.569+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:28:01.611+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.186 seconds
+[2026-03-27T23:28:32.219+0000] {processor.py:161} INFO - Started process (PID=1174) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:28:32.222+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:28:32.226+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:32.225+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:28:32.251+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:28:32.328+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:32.327+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:28:32.374+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:28:32.373+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:28:32.420+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.217 seconds
+[2026-03-27T23:29:13.012+0000] {processor.py:161} INFO - Started process (PID=1233) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:29:13.018+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:29:13.030+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:13.029+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:29:13.085+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:29:13.233+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:13.232+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:29:13.260+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:13.260+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:29:13.477+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.502 seconds
+[2026-03-27T23:29:44.212+0000] {processor.py:161} INFO - Started process (PID=1294) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:29:44.214+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:29:44.226+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:44.224+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:29:44.307+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:29:44.590+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:44.589+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:29:44.661+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:29:44.661+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:29:44.710+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.519 seconds
+[2026-03-27T23:30:16.480+0000] {processor.py:161} INFO - Started process (PID=1354) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:30:16.489+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:30:16.495+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:30:16.494+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:30:16.547+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:30:16.878+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:30:16.877+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:30:17.022+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:30:17.021+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:30:17.221+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.770 seconds
+[2026-03-27T23:31:33.464+0000] {processor.py:161} INFO - Started process (PID=1429) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:31:33.478+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:31:33.510+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:31:33.497+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:31:33.661+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:31:34.040+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:31:34.029+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:31:34.181+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:31:34.181+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:31:34.439+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.057 seconds
+[2026-03-27T23:32:26.858+0000] {processor.py:161} INFO - Started process (PID=1498) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:32:26.876+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:32:26.900+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:32:26.899+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:32:27.171+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:32:27.804+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:32:27.803+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:32:28.032+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:32:28.032+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:32:28.220+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.451 seconds
+[2026-03-27T23:32:58.881+0000] {processor.py:161} INFO - Started process (PID=1557) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:32:58.895+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:32:58.900+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:32:58.899+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:32:58.972+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:32:59.201+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:32:59.200+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:32:59.240+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:32:59.239+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:32:59.342+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.493 seconds
+[2026-03-27T23:33:32.942+0000] {processor.py:161} INFO - Started process (PID=1615) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:33:32.965+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:33:32.984+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:33:32.983+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:33:33.225+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:33:33.673+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:33:33.673+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:33:33.823+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:33:33.822+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:33:34.067+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.162 seconds
+[2026-03-27T23:35:50.204+0000] {processor.py:161} INFO - Started process (PID=1705) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:35:50.252+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:35:50.270+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:35:50.269+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:35:50.534+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:35:51.125+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:35:51.124+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:35:51.280+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:35:51.280+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:35:51.508+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.342 seconds
+[2026-03-27T23:36:51.334+0000] {processor.py:161} INFO - Started process (PID=1769) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:36:51.365+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:36:51.413+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:36:51.412+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:36:51.544+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:36:52.190+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:36:52.189+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:36:52.319+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:36:52.318+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:36:52.625+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.316 seconds
+[2026-03-27T23:38:09.347+0000] {processor.py:161} INFO - Started process (PID=1854) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:38:09.392+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:38:09.417+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:38:09.416+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:38:09.530+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:38:10.024+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:38:10.023+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:38:10.194+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:38:10.193+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:38:10.520+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.207 seconds
+[2026-03-27T23:39:38.539+0000] {processor.py:161} INFO - Started process (PID=1945) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:39:38.549+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:39:38.566+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:39:38.565+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:39:38.712+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:39:39.098+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:39:39.097+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:39:39.224+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:39:39.223+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:39:39.379+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.891 seconds
+[2026-03-27T23:40:37.987+0000] {processor.py:161} INFO - Started process (PID=2014) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:40:37.990+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:40:38.006+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:40:38.005+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:40:38.266+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:40:38.757+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:40:38.756+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:40:38.932+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:40:38.932+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:40:39.115+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.165 seconds
+[2026-03-27T23:41:58.933+0000] {processor.py:161} INFO - Started process (PID=2103) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:41:58.948+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:41:58.986+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:41:58.985+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:41:59.110+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:42:00.503+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:42:00.502+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:42:00.677+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:42:00.676+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:42:00.857+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.833 seconds
+[2026-03-27T23:43:09.788+0000] {processor.py:161} INFO - Started process (PID=2175) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:43:09.793+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:43:09.798+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:09.798+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:43:09.832+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:43:09.934+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:09.934+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:43:09.974+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:09.973+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:43:10.022+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.256 seconds
+[2026-03-27T23:43:41.104+0000] {processor.py:161} INFO - Started process (PID=2234) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:43:41.110+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:43:41.116+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:41.115+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:43:41.164+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:43:41.242+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:41.242+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:43:41.271+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:43:41.270+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:43:41.309+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.228 seconds
+[2026-03-27T23:44:12.031+0000] {processor.py:161} INFO - Started process (PID=2293) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:44:12.033+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:44:12.046+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:12.044+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:44:12.096+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:44:12.347+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:12.346+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:44:12.413+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:12.410+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:44:12.522+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.526 seconds
+[2026-03-27T23:44:43.522+0000] {processor.py:161} INFO - Started process (PID=2352) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:44:43.527+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:44:43.543+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:43.542+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:44:43.609+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:44:43.708+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:43.708+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:44:43.733+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:44:43.732+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:44:43.789+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.290 seconds
+[2026-03-27T23:45:14.226+0000] {processor.py:161} INFO - Started process (PID=2411) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:45:14.229+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:45:14.234+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:14.233+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:45:14.272+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:45:14.486+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:14.486+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:45:14.524+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:14.523+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:45:14.717+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.506 seconds
+[2026-03-27T23:45:45.316+0000] {processor.py:161} INFO - Started process (PID=2470) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:45:45.318+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:45:45.321+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:45.320+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:45:45.357+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:45:45.526+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:45.526+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:45:45.614+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:45:45.614+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:45:45.697+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.397 seconds
+[2026-03-27T23:46:16.430+0000] {processor.py:161} INFO - Started process (PID=2529) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:46:16.432+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:46:16.442+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:46:16.439+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:46:16.477+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:46:16.706+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:46:16.705+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:46:16.797+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:46:16.797+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:46:16.876+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.468 seconds
+[2026-03-27T23:48:04.821+0000] {processor.py:161} INFO - Started process (PID=2609) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:48:04.825+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:48:04.832+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:04.830+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:48:04.878+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:48:05.065+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:05.065+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:48:05.145+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:05.145+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:48:05.226+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.480 seconds
+[2026-03-27T23:48:40.683+0000] {processor.py:161} INFO - Started process (PID=2672) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:48:40.702+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:48:40.709+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:40.708+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:48:40.997+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:48:41.421+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:41.420+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:48:41.484+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:48:41.483+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:48:41.629+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.040 seconds
+[2026-03-27T23:49:13.332+0000] {processor.py:161} INFO - Started process (PID=2731) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:49:13.443+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:49:13.490+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:49:13.478+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:49:13.814+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:49:14.918+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:49:14.908+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:49:15.020+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:49:15.019+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:49:15.223+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 2.096 seconds
+[2026-03-27T23:49:56.731+0000] {processor.py:161} INFO - Started process (PID=2793) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:49:56.733+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:49:56.736+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:49:56.735+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:49:56.797+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:49:57.040+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:49:57.038+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:49:57.113+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:49:57.113+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:49:57.245+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.535 seconds
+[2026-03-27T23:50:28.223+0000] {processor.py:161} INFO - Started process (PID=2851) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:50:28.236+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:50:28.256+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:28.255+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:50:28.402+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:50:28.733+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:28.732+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:50:28.791+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:28.790+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:50:28.884+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.705 seconds
+[2026-03-27T23:50:59.657+0000] {processor.py:161} INFO - Started process (PID=2909) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:50:59.660+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:50:59.664+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:59.662+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:50:59.740+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:50:59.844+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:59.843+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:50:59.867+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:50:59.866+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:50:59.903+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.296 seconds
+[2026-03-27T23:51:30.348+0000] {processor.py:161} INFO - Started process (PID=2964) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:51:30.355+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:51:30.364+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:51:30.361+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:51:30.411+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:51:30.683+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:51:30.683+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:51:30.737+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:51:30.735+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:51:30.852+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.531 seconds
+[2026-03-27T23:52:02.588+0000] {processor.py:161} INFO - Started process (PID=3022) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:52:02.590+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:52:02.609+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:02.608+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:52:02.706+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:52:03.229+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:03.228+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:52:03.356+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:03.356+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:52:03.685+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.146 seconds
+[2026-03-27T23:52:33.824+0000] {processor.py:161} INFO - Started process (PID=3080) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:52:33.826+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:52:33.830+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:33.829+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:52:33.883+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:52:34.019+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:34.018+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:52:34.050+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:52:34.049+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:52:34.126+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.324 seconds
+[2026-03-27T23:53:04.245+0000] {processor.py:161} INFO - Started process (PID=3138) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:53:04.247+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:53:04.249+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:04.248+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:53:04.273+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:53:04.366+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:04.365+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:53:04.391+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:04.391+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:53:04.429+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.196 seconds
+[2026-03-27T23:53:35.056+0000] {processor.py:161} INFO - Started process (PID=3196) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:53:35.057+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:53:35.059+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:35.059+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:53:35.094+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:53:35.167+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:35.167+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:53:35.192+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:53:35.192+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:53:35.249+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.209 seconds
+[2026-03-27T23:54:05.556+0000] {processor.py:161} INFO - Started process (PID=3253) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:54:05.558+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:54:05.560+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:05.559+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:54:05.595+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:54:05.695+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:05.694+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:54:05.713+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:05.713+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:54:05.752+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.209 seconds
+[2026-03-27T23:54:36.250+0000] {processor.py:161} INFO - Started process (PID=3311) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:54:36.252+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:54:36.259+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:36.259+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:54:36.282+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:54:36.355+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:36.355+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:54:36.374+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:54:36.374+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:54:36.409+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.171 seconds
+[2026-03-27T23:55:08.051+0000] {processor.py:161} INFO - Started process (PID=3369) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:55:08.054+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:55:08.056+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:08.055+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:55:08.106+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:55:08.238+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:08.237+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:55:08.269+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:08.268+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:55:08.319+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.303 seconds
+[2026-03-27T23:55:38.812+0000] {processor.py:161} INFO - Started process (PID=3427) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:55:38.840+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:55:38.870+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:38.869+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:55:38.985+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:55:39.263+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:39.262+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:55:39.323+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:55:39.322+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:55:39.395+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.619 seconds
+[2026-03-27T23:56:10.431+0000] {processor.py:161} INFO - Started process (PID=3485) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:56:10.434+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:56:10.447+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:10.446+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:56:10.558+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:56:10.838+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:10.838+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:56:10.913+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:10.912+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:56:11.126+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.740 seconds
+[2026-03-27T23:56:42.152+0000] {processor.py:161} INFO - Started process (PID=3544) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:56:42.201+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:56:42.222+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:42.221+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:56:42.425+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:56:42.766+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:42.765+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:56:42.851+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:56:42.850+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:56:42.980+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.863 seconds
+[2026-03-27T23:57:13.834+0000] {processor.py:161} INFO - Started process (PID=3601) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:57:13.840+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:57:13.842+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:13.841+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:57:13.944+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:57:14.189+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:14.189+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:57:14.221+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:14.221+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:57:14.260+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.480 seconds
+[2026-03-27T23:57:44.796+0000] {processor.py:161} INFO - Started process (PID=3658) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:57:44.798+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:57:44.801+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:44.800+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:57:44.842+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:57:44.983+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:44.983+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:57:45.043+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:57:45.041+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:57:45.176+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.408 seconds
+[2026-03-27T23:58:15.921+0000] {processor.py:161} INFO - Started process (PID=3716) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:58:15.923+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:58:15.926+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:15.925+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:58:15.967+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:58:16.185+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:16.185+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:58:16.227+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:16.227+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:58:16.286+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.388 seconds
+[2026-03-27T23:58:46.544+0000] {processor.py:161} INFO - Started process (PID=3773) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:58:46.560+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:58:46.564+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:46.563+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:58:46.676+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:58:46.855+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:46.854+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:58:46.899+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:58:46.898+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:58:46.978+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.492 seconds
+[2026-03-27T23:59:17.099+0000] {processor.py:161} INFO - Started process (PID=3833) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:59:17.101+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:59:17.103+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:59:17.102+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:59:17.136+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:59:17.206+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:59:17.206+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:59:17.229+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:59:17.228+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:59:17.269+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.181 seconds
+[2026-03-27T23:59:47.599+0000] {processor.py:161} INFO - Started process (PID=3891) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:59:47.610+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2026-03-27T23:59:47.613+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:59:47.612+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:59:47.755+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2026-03-27T23:59:48.414+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:59:48.413+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-27T23:59:48.599+0000] {logging_mixin.py:188} INFO - [2026-03-27T23:59:48.588+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2026-03-27T23:59:48.785+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.225 seconds
