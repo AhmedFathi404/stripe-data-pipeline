@@ -1,8 +1,8 @@
-\# Stripe Data Pipeline (Airflow + Docker)
+# Stripe Data Pipeline (Airflow + Docker)
 
 
 
-\## Overview
+## Overview
 
 This project is an end-to-end Data Engineering pipeline that extracts data from Stripe API, loads it into a Postgres Data Warehouse, and creates analytics tables.
 
@@ -12,69 +12,69 @@ The pipeline is orchestrated using Apache Airflow and runs inside Docker.
 
 
 
-\-------------------------------------------------------------
+-------------------------------------------------------------
 
 
 
-\## Tech Stack
+## Tech Stack
 
-\- Python
+- Python
 
-\- Apache Airflow
+- Apache Airflow
 
-\- Docker \& Docker Compose
+- Docker & Docker Compose
 
-\- PostgreSQL
+- PostgreSQL
 
-\- Stripe API
-
-
-
-\-------------------------------------------------------------
+- Stripe API
 
 
 
-\## Pipeline Flow
-
-1\. Extract data from Stripe API (Customers, Payments, Invoices)
-
-2\. Store raw data as JSON files
-
-3\. Load data into Data Warehouse (Postgres)
-
-4\. Transform data into analytics table (`customers\_summary`)
-
-5\. Orchestrate everything using Airflow DAG
+-------------------------------------------------------------
 
 
 
+## Pipeline Flow
+
+1. Extract data from Stripe API (Customers, Payments, Invoices)
+
+2. Store raw data as JSON files
+
+3. Load data into Data Warehouse (Postgres)
+
+4. Transform data into analytics table (`customers_summary`)
+
+5. Orchestrate everything using Airflow DAG
 
 
-\--------------------------------------------------
 
 
 
-\## Project Structure
+--------------------------------------------------
 
 
 
-airflow\_project/
+## Project Structure
+
+
+
+airflow_project/
 
 │
 
 ├── dags/
 
-│ ├── 1st\_Project/
+│ ├── 1st_Project/
 
-│ │ ├── stripe\_ingestion.py
+│ │ ├── stripe_ingestion.py
 
-│ │ ├── load\_to\_dw.py
+│ │ ├── load_to_dw.py
 
-│ │ └── create\_summary.py
+│ │ └── create_summary.py
 
 │ │
 
-│ └── stripe\_pipeline.py
+│ └── stripe_pipeline.py
 
 │
 
@@ -82,19 +82,19 @@ airflow\_project/
 
 
 
-\----------------------------------------------
+----------------------------------------------
 
 
 
-\## How to Run
+## How to Run
 
 
 
-\### 1. Start Docker
+### 1. Start Docker
 
 docker compose up -d
 
-\###2. Open Airflow UI
+###2. Open Airflow UI
 
 
 
@@ -108,27 +108,27 @@ password: airflow
 
 
 
-3\. Run Pipeline
+3. Run Pipeline
 
 Trigger DAG: stripe\_data\_pipeline
 
-\------------------------------------------------
+------------------------------------------------
 
 
 
 Output Tables
 
-dim\_customers
+dim_customers
 
-fact\_payments
+fact_payments
 
-fact\_invoices
+fact_invoices
 
-customers\_summary
+customers_summary
 
 
 
-\-----------------------------------------------
+-----------------------------------------------
 
 
 
@@ -142,7 +142,7 @@ Logs available in Airflow UI
 
 
 
-\-------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------
 
 Author
 
